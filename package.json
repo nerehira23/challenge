@@ -1,0 +1,22 @@
+{
+  "name": "challenge",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "bddgen && playwright test",
+    "bddgen": "bddgen"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.0.1",
+    "@playwright/test": "^1.58.0",
+    "@types/node": "^25.1.0",
+    "playwright-bdd": "^7.4.1"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
