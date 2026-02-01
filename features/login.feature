@@ -1,7 +1,7 @@
 @addProduct @regression
 Feature: User Authentication and Shopping Cart
 
-  Scenario: Login, add product to cart, and logout
+  Scenario: Successful login and add product to cart
     Given I navigate to the login page
     When I enter valid credentials
     And I click on the login button

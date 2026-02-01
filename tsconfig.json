@@ -15,7 +15,7 @@
     "incremental": true,
     "baseUrl": ".",
     "paths": {
-      "@pageObjects/*": ["pageObjects/*"],
+      "@pages/*": ["pages/*"],
       "@utils/*": ["utils/*"],
       "@fixtures/*": ["fixtures/*"]
     },
@@ -23,6 +23,6 @@
     "useUnknownInCatchVariables": false,
     "lib": ["es2016", "dom"]
   },
-  "include": ["tests/**/*.ts", "utils/**/*.ts", "pageObjects/**/*.ts", "fixtures/**/*.ts", "."],
+  "include": ["tests/**/*.ts", "utils/**/*.ts", "page/**/*.ts", "fixtures/**/*.ts", "."],
   "exclude": ["node_modules", "k6"]
 }

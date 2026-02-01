@@ -101,7 +101,7 @@ npx playwright show-report
   - Contiene los archivos `.feature` en Gherkin.
 - `steps/`
   - Contiene los step definitions (Given/When/Then) organizados por funcionalidad.
-- `pageObjects/`
+- `pages/`
   - Implementación del Page Object Model (POM).
 - `fixtures/`
   - Fixtures de Playwright para inyectar Page Objects en steps.

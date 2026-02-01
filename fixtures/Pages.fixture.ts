@@ -1,15 +1,15 @@
 import { test as base } from 'playwright-bdd'
-import { LoginPage } from '@pageObjects/login/login.page'
-import { ProductsPage } from '@pageObjects/products/products.page'
-import { MenuPage } from '@pageObjects/menu/menu.page'
+import { LoginPage } from '@pages/login/login.page'
+import { ProductsPage } from '@pages/products/products.page'
+import { MenuPage } from '@pages/menu/menu.page'
 
-type LoginPageObject = {
+type pages = {
   loginPage: LoginPage
   productsPage: ProductsPage
   menuPage: MenuPage
 }
 
-export const test = base.extend<LoginPageObject>({
+export const test = base.extend<pages>({
   loginPage: async ({ page }, use) => {
     await use(new LoginPage(page))
   },
